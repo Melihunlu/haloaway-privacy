@@ -24,7 +24,7 @@ Please include your iPhone and Mac models, their iOS and macOS versions, and wha
 1. On your Mac, right-click (or Control-click) the HaloAway ring in the menu bar and choose "Pair iPhone…". You can also choose "Pair a new iPhone" on the Devices page of the HaloAway window.
 2. On your iPhone, open HaloAway and follow the guide.
 3. Approve the pairing:
-   - If you used "Choose nearby Mac", check that both screens show the same 6-digit number, then confirm on both.
+   - If both screens show a 6-digit number ("Choose nearby Mac" or "Pair by comparing numbers"), check that it is the same, then confirm on both.
    - If you scanned the QR code or typed the code, there is no number to compare. Approve on your Mac only if the iPhone is yours.
 
 ### My Mac doesn't lock when I walk away
