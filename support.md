@@ -21,12 +21,16 @@ Please include your iPhone and Mac models, their iOS and macOS versions, and wha
 
 ### How do I pair my iPhone and Mac?
 
-Open HaloAway on your Mac and choose "Pair iPhone…" from the ring in the menu bar. Then open HaloAway on your iPhone and follow the guide. Check that both screens show the same 6-digit number before you approve.
+1. On your Mac, right-click (or Control-click) the HaloAway ring in the menu bar and choose "Pair iPhone…". You can also choose "Pair a new iPhone" on the Devices page of the HaloAway window.
+2. On your iPhone, open HaloAway and follow the guide.
+3. Approve the pairing:
+   - If you used "Choose nearby Mac", check that both screens show the same 6-digit number, then confirm on both.
+   - If you scanned the QR code or typed the code, there is no number to compare. Approve on your Mac only if the iPhone is yours.
 
 ### My Mac doesn't lock when I walk away
 
 - Make sure Bluetooth is on and allowed for HaloAway on both devices.
-- Make sure auto-lock isn't paused.
+- Make sure "Lock when I leave" is on and auto-lock isn't paused.
 - Choose a shorter lock distance.
 - On your Mac, check whether HaloAway shows a missing permission. If you don't want to give the lock permission, choose "Immediately" for requiring a password after the display turns off, in System Settings › Lock Screen.
 

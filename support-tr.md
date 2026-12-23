@@ -21,12 +21,16 @@ iPhone ve Mac modelinizi, iOS ve macOS sürümlerini ve ekranda ne gördüğün�
 
 ### iPhone'umla Mac'imi nasıl eşleştiririm?
 
-Mac'te HaloAway'i açın ve menü çubuğundaki halkadan "iPhone eşleştir…" seçin. Sonra iPhone'da HaloAway'i açıp rehberi izleyin. Onaylamadan önce iki ekranda da aynı 6 haneli sayının göründüğünü kontrol edin.
+1. Mac'te menü çubuğundaki HaloAway halkasına sağ tıklayın (ya da Control tuşuna basarak tıklayın) ve "iPhone eşleştir…" seçin. HaloAway penceresindeki Cihazlar sayfasından "Yeni iPhone eşleştir"i de seçebilirsiniz.
+2. iPhone'da HaloAway'i açıp rehberi izleyin.
+3. Eşleşmeyi onaylayın:
+   - "Yakındaki Mac'i seç" ile eşleştirdiyseniz iki ekranda da aynı 6 haneli sayının göründüğünü kontrol edin, sonra ikisinde de onaylayın.
+   - QR kodu okuttuysanız ya da kodu yazdıysanız karşılaştırılacak sayı yoktur. Mac'te yalnız iPhone sizinse onaylayın.
 
 ### Uzaklaşınca Mac'im kilitlenmiyor
 
 - İki cihazda da Bluetooth'un açık ve HaloAway'e izinli olduğunu kontrol edin.
-- Otomatik kilidin duraklatılmadığını kontrol edin.
+- "Uzaklaşınca kilitle"nin açık olduğunu ve otomatik kilidin duraklatılmadığını kontrol edin.
 - Daha kısa bir kilitleme mesafesi seçin.
 - Mac'te HaloAway'in eksik izin uyarısı gösterip göstermediğine bakın. Kilitleme iznini vermek istemiyorsanız Sistem Ayarları › Kilitli Ekran'da, ekran kapandıktan sonra şifre istenmesi için "Hemen"i seçin.
 
