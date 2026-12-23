@@ -30,7 +30,7 @@ Please include your iPhone and Mac models, their iOS and macOS versions, and wha
 ### My Mac doesn't lock when I walk away
 
 - Make sure Bluetooth is on and allowed for HaloAway on both devices.
-- Open HaloAway on your iPhone and don't swipe it away in the app switcher. If you do, your iPhone won't reopen it in the background and your Mac stops locking.
+- Open HaloAway on your iPhone and don't swipe it away in the app switcher. If you do, your Mac locks once to stay protected, and then auto-lock stops working until you open HaloAway on your iPhone again.
 - Make sure HaloAway is running on your Mac: its ring is in the menu bar. To start it after every restart, turn on "Open at login".
 - Make sure "Lock when I leave" is on and auto-lock isn't paused.
 - Choose a shorter lock distance, or measure the signal again with your iPhone next to your Mac.
@@ -38,7 +38,7 @@ Please include your iPhone and Mac models, their iOS and macOS versions, and wha
 
 ### My Mac locks too early
 
-Walls, bags and pockets weaken the Bluetooth signal. Measure the signal again with your iPhone next to your Mac, or choose a longer lock distance.
+Walls, bags and pockets weaken the Bluetooth signal. Measure the signal again with your iPhone next to your Mac, or choose a longer lock distance. Your Mac also locks if you swipe HaloAway away in the iPhone's app switcher.
 
 ### Can HaloAway unlock my Mac?
 

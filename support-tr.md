@@ -30,7 +30,7 @@ iPhone ve Mac modelinizi, iOS ve macOS sürümlerini ve ekranda ne gördüğün�
 ### Uzaklaşınca Mac'im kilitlenmiyor
 
 - İki cihazda da Bluetooth'un açık ve HaloAway'e izinli olduğunu kontrol edin.
-- iPhone'da HaloAway'i açın ve uygulama değiştiriciden yukarı kaydırıp kapatmayın. Kapatırsanız iPhone onu arka planda yeniden açmaz ve Mac'iniz kilitlenmez.
+- iPhone'da HaloAway'i açın ve uygulama değiştiriciden yukarı kaydırıp kapatmayın. Kapatırsanız Mac'iniz koruma için bir kez kilitlenir; iPhone'da HaloAway'i yeniden açana kadar otomatik kilit çalışmaz.
 - Mac'te HaloAway'in çalıştığını kontrol edin: halkası menü çubuğunda görünür. Her yeniden başlatmadan sonra açılması için "Açılışta başlat" ayarını açın.
 - "Uzaklaşınca kilitle"nin açık olduğunu ve otomatik kilidin duraklatılmadığını kontrol edin.
 - Daha kısa bir kilitleme mesafesi seçin ya da iPhone Mac'in yanındayken sinyali yeniden ölçün.
@@ -38,7 +38,7 @@ iPhone ve Mac modelinizi, iOS ve macOS sürümlerini ve ekranda ne gördüğün�
 
 ### Mac'im çok erken kilitleniyor
 
-Duvar, çanta ve cep Bluetooth sinyalini zayıflatır. iPhone Mac'in yanındayken sinyali yeniden ölçün ya da daha uzun bir kilitleme mesafesi seçin.
+Duvar, çanta ve cep Bluetooth sinyalini zayıflatır. iPhone Mac'in yanındayken sinyali yeniden ölçün ya da daha uzun bir kilitleme mesafesi seçin. iPhone'da HaloAway'i uygulama değiştiriciden kapatırsanız Mac yine kilitlenir.
 
 ### HaloAway Mac'imin kilidini açabilir mi?
 
