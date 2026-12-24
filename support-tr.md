@@ -24,7 +24,7 @@ iPhone ve Mac modelinizi, iOS ve macOS sürümlerini ve ekranda ne gördüğün�
 1. Mac'te menü çubuğundaki HaloAway halkasına sağ tıklayın (ya da Control tuşuna basarak tıklayın) ve "iPhone eşleştir…" seçin. HaloAway penceresindeki Cihazlar sayfasından "Yeni iPhone eşleştir"i de seçebilirsiniz.
 2. iPhone'da HaloAway'i açıp rehberi izleyin.
 3. Eşleşmeyi onaylayın:
-   - İki ekranda 6 haneli bir sayı görünüyorsa ("Yakındaki Mac'i seç" ya da "Sayıyı karşılaştırarak eşleş") aynı olduğunu kontrol edin, sonra ikisinde de onaylayın.
+   - İki ekranda 6 haneli bir sayı görünüyorsa ("Sayıyı karşılaştırarak eşleş") aynı olduğunu kontrol edin, sonra ikisinde de onaylayın.
    - QR kodu okuttuysanız ya da kodu yazdıysanız karşılaştırılacak sayı yoktur. Mac'te yalnız iPhone sizinse onaylayın.
 
 ### Uzaklaşınca Mac'im kilitlenmiyor
